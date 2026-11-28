@@ -319,6 +319,20 @@
    },
    "status": "active",
    "ver": "1.2.13"
+  },
+  {
+   "product": "DUB1",
+   "keyId": "EGFM8Q",
+   "dev": "C5CDFFEA8B90",
+   "envelope": {
+    "magic": "SONENV1",
+    "product": "DUB1",
+    "ver": "0.8.6",
+    "kcv": "b8fd767747df3b1f",
+    "wrapped": "KdxZS978BjXkL7s8CFGhlPdx1TIX/K0iRFcQ/8NdzScBgTNY3M0L6USaDLyTi0II8KA+Ro3LFCVGB7q8"
+   },
+   "status": "active",
+   "edition": "vip"
   }
  ]
 }
