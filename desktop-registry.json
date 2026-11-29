@@ -121,9 +121,10 @@
     "product": "EDT-BDS",
     "ver": "1.0.0",
     "kcv": "a8a08a38271e9953",
-    "wrapped": "D9FhVAOCHvuwt3rbV4fRijJvsjxgrhqaWwAfq5n0VJ8soe6yg4FyRqbV+XfjH9GA0sxjgedKDukTaHJN"
+    "wrapped": "WaingQaWhAyEtg/KvYzVzcpEtBh/CXIGdYCXjnRV+8555ZvlMDDG2dmD0fZi8aSUXxF9XYwCzU4N2qpw"
    },
-   "status": "active"
+   "status": "active",
+   "ver": "1.0.0"
   },
   {
    "product": "EDT-BDS",
