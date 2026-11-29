@@ -391,6 +391,20 @@
    },
    "status": "active",
    "edition": "vip"
+  },
+  {
+   "product": "DUB1",
+   "keyId": "X22TA4",
+   "dev": "66EC-43E1-A254-5300",
+   "envelope": {
+    "magic": "SONENV1",
+    "product": "DUB1",
+    "ver": "0.9.0",
+    "kcv": "9d5d20918a609d3f",
+    "wrapped": "QPFl2VSyYVzuWoDYDtwvEDtg+48Yes1+s0mWC8VpwcmvS+zxgjpE2A0DJC8l8t/o7cH4cROInWyvvWVc"
+   },
+   "status": "active",
+   "edition": "standard"
   }
  ]
 }
