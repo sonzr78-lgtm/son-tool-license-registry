@@ -35,12 +35,12 @@
    "envelope": {
     "magic": "SONENV1",
     "product": "EDT1",
-    "ver": "1.1.22",
-    "kcv": "5bcac5783e1bfa7d",
-    "wrapped": "VCX98cpiuWNoYLujE5qE2GyJu6JCrT0iQRmg4Mnemq/PzOclmvGyVT9DPoPFljT1Pg4quvl4SHosyomx"
+    "ver": "1.1.23",
+    "kcv": "978d1baf9e05642c",
+    "wrapped": "afKDOZRonlPapdXPkOWTb8jSzKURZblcn5EiYD/SPASqmR38lP9gVX2BU0G6BkWK41SUzPBQc5genNqY"
    },
    "status": "active",
-   "ver": "1.1.22"
+   "ver": "1.1.23"
   },
   {
    "product": "ZAL1",
