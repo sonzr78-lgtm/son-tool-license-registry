@@ -35,12 +35,12 @@
    "envelope": {
     "magic": "SONENV1",
     "product": "EDT1",
-    "ver": "1.1.20",
-    "kcv": "75942a24558ea27d",
-    "wrapped": "dqjr61fee+YBgOt/Bj5lF4zI9N8aWEEI9VyBx9P8Ws6glUEkc6YFocC4IOhY1XrKeI2VxI94xnStdsl6"
+    "ver": "1.1.21",
+    "kcv": "a048c287cf385fb3",
+    "wrapped": "5Pf+yXIqkbLWweVmP5TzS2R88s92ya9EUXy/vlQ6QWdNyak5Wwh5dQMS11/UWZ0Js8EUN25vTxs45QzP"
    },
    "status": "active",
-   "ver": "1.1.20"
+   "ver": "1.1.21"
   },
   {
    "product": "ZAL1",
@@ -377,6 +377,20 @@
    },
    "status": "active",
    "ver": "1.2.16"
+  },
+  {
+   "product": "DUB1",
+   "keyId": "EXW3B3",
+   "dev": "66EC-43E1-A254-5300",
+   "envelope": {
+    "magic": "SONENV1",
+    "product": "DUB1",
+    "ver": "0.9.0",
+    "kcv": "9d5d20918a609d3f",
+    "wrapped": "Vh1rjTjANfGKAvpRX9GUeIzk3VeomfaRyKNhDtkkGmPCsSaxL+pc0yKrWuZTkI33M3bec/2TSmdy8vmc"
+   },
+   "status": "active",
+   "edition": "vip"
   }
  ]
 }
