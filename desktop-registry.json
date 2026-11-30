@@ -447,6 +447,34 @@
    },
    "status": "active",
    "ver": "1.2.19"
+  },
+  {
+   "product": "ZAL1",
+   "keyId": "774RBM",
+   "dev": "113859C57DC9",
+   "envelope": {
+    "magic": "SONENV1",
+    "product": "ZAL1",
+    "ver": "1.2.10",
+    "kcv": "73b76762cea59ff9",
+    "wrapped": "8PeAZvQQ1trlRmavCciVA63uivgrwgkTp5qvZqR1SUFQa1t1t7HaSwcRW0nuGHfnQtrFrODpdWDAsnmx"
+   },
+   "status": "active",
+   "ver": "1.2.10"
+  },
+  {
+   "product": "ZAL1",
+   "keyId": "HX2GR3",
+   "dev": "C5CDFFEA8B90",
+   "envelope": {
+    "magic": "SONENV1",
+    "product": "ZAL1",
+    "ver": "1.2.10",
+    "kcv": "73b76762cea59ff9",
+    "wrapped": "4kCA2t7hbPtOXjkNIAYHOJB3gqYHil5Q5E773fAHcze8Ji7eMtsLW6Vl58JpSzPofXx4w83I6rusGHkN"
+   },
+   "status": "active",
+   "ver": "1.2.10"
   }
  ]
 }
