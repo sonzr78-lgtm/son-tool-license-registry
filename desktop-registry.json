@@ -531,6 +531,20 @@
    },
    "status": "active",
    "ver": "1.2.23"
+  },
+  {
+   "product": "AFD1",
+   "keyId": "B68H9T",
+   "dev": "66EC-43E1-A254-5300",
+   "envelope": {
+    "magic": "SONENV1",
+    "product": "AFD1",
+    "ver": "1.2.24",
+    "kcv": "5055e4d48f8008d3",
+    "wrapped": "5tvrrQ1hacU8g+XDWm20eB837wsExoyJLeXXOZ53hEZxIO9j34no9PymunQ9M087iFuDmtN7WTr3eZ/u"
+   },
+   "status": "active",
+   "ver": "1.2.24"
   }
  ]
 }
