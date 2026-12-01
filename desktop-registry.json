@@ -672,6 +672,34 @@
    },
    "status": "active",
    "ver": "1.2.30"
+  },
+  {
+   "product": "EDT-BDS",
+   "keyId": "H62VFW",
+   "dev": "6F63-1F47-C94F-48EB",
+   "envelope": {
+    "magic": "SONENV1",
+    "product": "EDT-BDS",
+    "ver": "1.0.0",
+    "kcv": "a8a08a38271e9953",
+    "wrapped": "6YMYUl8CHZzE+f1/bJxkdyWusWUP+DR0hz3AKNsHZGzMEMurrwOzI11AiemsSBEgiSKtvidQBQBnWtBY"
+   },
+   "status": "active",
+   "ver": "1.4.0"
+  },
+  {
+   "product": "EDT-BDS",
+   "keyId": "N2GFYZ",
+   "dev": "66EC-43E1-A254-5300",
+   "envelope": {
+    "magic": "SONENV1",
+    "product": "EDT-BDS",
+    "ver": "1.0.0",
+    "kcv": "a8a08a38271e9953",
+    "wrapped": "wj/LuFDpJ42CgiCCKEA2QZnheKIqeM/vwvf9vmboUZPDwETmLdxyFh7yFdsS9VkD1IB5oyzCpnZJgwQQ"
+   },
+   "status": "active",
+   "ver": "1.4.0"
   }
  ]
 }
