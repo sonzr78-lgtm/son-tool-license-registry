@@ -561,6 +561,20 @@
    },
    "status": "active",
    "edition": "standard"
+  },
+  {
+   "product": "VET1",
+   "keyId": "45SPS4",
+   "dev": "6F63-1F47-C94F-48EB",
+   "envelope": {
+    "magic": "SONENV1",
+    "product": "VET1",
+    "ver": "1.1.0",
+    "kcv": "33f7f9b318d2c224",
+    "wrapped": "aOsYKg9LjO7sN57AgwZMO7nUIpQGb45Fm4AARjm/+VSFUoSi15mV6nYuRxdEr+CrtibO4Y4d6X995aDS"
+   },
+   "status": "active",
+   "edition": "standard"
   }
  ]
 }
