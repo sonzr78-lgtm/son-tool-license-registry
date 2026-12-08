@@ -590,6 +590,20 @@
    "status": "active",
    "edition": "standard",
    "ver": "1.2.3"
+  },
+  {
+   "product": "VET1",
+   "keyId": "YWKH4Z",
+   "dev": "66EC-43E1-A254-5300",
+   "envelope": {
+    "magic": "SONENV1",
+    "product": "VET1",
+    "ver": "1.2.6",
+    "kcv": "475fbe1c03152c93",
+    "wrapped": "7lEabbKxZhXNvQvsPMku36USuXeSiZqq9Lp/1JErGFu3jJiZvSeVNHlw2rcx+ERFGPFy4sZJLbEvF9Jl"
+   },
+   "status": "active",
+   "edition": "standard"
   }
  ]
 }
