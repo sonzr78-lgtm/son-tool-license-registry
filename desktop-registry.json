@@ -575,6 +575,20 @@
    },
    "status": "active",
    "edition": "standard"
+  },
+  {
+   "product": "VET1",
+   "keyId": "PNGVYS",
+   "dev": "6F631F47C94F48EB",
+   "envelope": {
+    "magic": "SONENV1",
+    "product": "VET1",
+    "ver": "1.2.0",
+    "kcv": "e8877ab334f8b19f",
+    "wrapped": "pMrJ8UqY0HmQRsqdioUwDcQ3XZyRIsCCZT6DZHTryv3tFuH7PwzcE+6tz9b6EChrbPnXBoOqqZ8r0htR"
+   },
+   "status": "active",
+   "edition": "standard"
   }
  ]
 }
