@@ -612,12 +612,13 @@
    "envelope": {
     "magic": "SONENV1",
     "product": "VET1",
-    "ver": "1.2.7",
-    "kcv": "a9d11eefdf5ddafb",
-    "wrapped": "+JMwFkeqpZDByWjnSCXh/AJBdPSeY/iHxtindJAyx3MK0PeI/dvyrY7D5nnMDwukHbKOZpd9yu5oFfrn"
+    "ver": "1.2.8",
+    "kcv": "92c941b7da50777c",
+    "wrapped": "hZE0H64nnSR21b9plUnNr+O+uwxuT+ayD7zFyQw6eNsytIEfjQAov01U0U/TUCJibqLV7m2BUZUVdHO2"
    },
    "status": "active",
-   "edition": "standard"
+   "edition": "standard",
+   "ver": "1.2.8"
   },
   {
    "product": "VET1",
