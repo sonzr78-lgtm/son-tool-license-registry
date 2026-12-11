@@ -583,13 +583,13 @@
    "envelope": {
     "magic": "SONENV1",
     "product": "VET1",
-    "ver": "1.2.3",
-    "kcv": "90054dba3703b9a8",
-    "wrapped": "meN31ltPz2TrWgMPKTyvvjNybJoiFV1UmfjY6FP6uxkdaz4OPbmRIzjlTT11Ze0BTPWJY9dMnNEvoImw"
+    "ver": "1.2.8",
+    "kcv": "92c941b7da50777c",
+    "wrapped": "FP3eMtefR4rxKLpnFPeaXc0q7rRqoMuQ4H0LZrg72NFMdAMyWznJG1iyIv3Zj4hUyS48d3VdBn8fJDEy"
    },
    "status": "active",
    "edition": "standard",
-   "ver": "1.2.3"
+   "ver": "1.2.8"
   },
   {
    "product": "VET1",
@@ -626,12 +626,13 @@
    "envelope": {
     "magic": "SONENV1",
     "product": "VET1",
-    "ver": "1.2.7",
-    "kcv": "a9d11eefdf5ddafb",
-    "wrapped": "fdpZeXNN8Xe5lEfmnuVkWzpxVDbsUUH0usDw96uJlSJFkYHdGiybp/mpGdvP6DKLfLwAqxdgMgNjdkYL"
+    "ver": "1.2.8",
+    "kcv": "92c941b7da50777c",
+    "wrapped": "/FsGLSpTLekXbaMrMur0hPGoE6ITfpW2ZuS3lWXGi+stYU6BLgbD2JVd+EqTqZRJhQXYz3euPQ7OLqcL"
    },
    "status": "active",
-   "edition": "standard"
+   "edition": "standard",
+   "ver": "1.2.8"
   }
  ]
 }
