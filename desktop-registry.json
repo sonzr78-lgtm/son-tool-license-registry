@@ -1342,6 +1342,21 @@
    "status": "active",
    "edition": "standard",
    "ver": "1.2.12"
+  },
+  {
+   "product": "VET1",
+   "keyId": "XCAFBM",
+   "dev": "66EC-43E1-A254-5300",
+   "envelope": {
+    "magic": "SONENV1",
+    "product": "VET1",
+    "ver": "1.2.12",
+    "kcv": "e702457872769fa7",
+    "wrapped": "o/VjOmxmsceX/T5DgTNLQk5bDkt5J7G0Dl57lQJEAWGUmiQ6RJaQIDdxvh3C026Px+TIs6UI+V0awnhx"
+   },
+   "status": "active",
+   "edition": "standard",
+   "ver": "1.2.12"
   }
  ]
 }
