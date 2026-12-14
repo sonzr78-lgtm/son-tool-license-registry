@@ -1312,6 +1312,21 @@
    },
    "status": "active",
    "ver": "1.2.54"
+  },
+  {
+   "product": "VET1",
+   "keyId": "PNGVYS",
+   "dev": "6F631F47C94F48EB",
+   "envelope": {
+    "magic": "SONENV1",
+    "product": "VET1",
+    "ver": "1.2.12",
+    "kcv": "e702457872769fa7",
+    "wrapped": "UcrVUOYRGmW7NDlyejsXxOK0pn3xUc5zSkIYuhxNLt51yMg93mSUAHdmUZLI5/egK0Hx/V4NsB3GO/CI"
+   },
+   "status": "active",
+   "edition": "standard",
+   "ver": "1.2.12"
   }
  ]
 }
