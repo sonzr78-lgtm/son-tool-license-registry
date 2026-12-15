@@ -2160,6 +2160,36 @@
    "status": "active",
    "edition": "vip",
    "ver": "0.9.28"
+  },
+  {
+   "product": "AL1",
+   "keyId": "4X98F8",
+   "ver": "1.0.11",
+   "dev": "6F63-1F47-C94F-48EB",
+   "envelope": {
+    "magic": "SONENV1",
+    "product": "AL1",
+    "ver": "1.0.11",
+    "kcv": "b6244cde495a3798",
+    "wrapped": "josXf8CQnlOAq8S8cd2fYN132U+glvl89725XwoGc6gYrxcWahMRuPm4MnCSMiUjKvfwOINeZA7xjNhU"
+   },
+   "status": "active",
+   "edition": "standard"
+  },
+  {
+   "product": "AL1",
+   "keyId": "Q3MCNU",
+   "ver": "1.0.11",
+   "dev": "66EC-43E1-A254-5300",
+   "envelope": {
+    "magic": "SONENV1",
+    "product": "AL1",
+    "ver": "1.0.11",
+    "kcv": "b6244cde495a3798",
+    "wrapped": "GkrKg3qPsRpUqWmN5CD6PPWdYTyHMlX7LogwadA1Gcjlb4hKMJlCB84bmlbIdwLHlAHNYBkQ0mkYX7kM"
+   },
+   "status": "active",
+   "edition": "standard"
   }
  ]
 }
