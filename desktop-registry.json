@@ -2014,6 +2014,21 @@
    "status": "active",
    "edition": "standard",
    "ver": "1.2.18"
+  },
+  {
+   "product": "VET1",
+   "keyId": "XCAFBM",
+   "dev": "66EC-43E1-A254-5300",
+   "envelope": {
+    "magic": "SONENV1",
+    "product": "VET1",
+    "ver": "1.2.18",
+    "kcv": "b40e861bebd9cb50",
+    "wrapped": "T9jk4N4Rn9VqwfF3qapXb8IfJmzr990u2aBvD3Ow/VxygJW8/RopDx5rHWG/VgppfHmyJFTe8a4pZ9mw"
+   },
+   "status": "active",
+   "edition": "standard",
+   "ver": "1.2.18"
   }
  ]
 }
