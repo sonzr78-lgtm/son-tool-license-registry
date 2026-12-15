@@ -2755,6 +2755,21 @@
    "status": "active",
    "edition": "vip",
    "ver": "0.9.32"
+  },
+  {
+   "product": "VET1",
+   "keyId": "PNGVYS",
+   "dev": "6F631F47C94F48EB",
+   "envelope": {
+    "magic": "SONENV1",
+    "product": "VET1",
+    "ver": "1.2.22",
+    "kcv": "8f899c529d57fe59",
+    "wrapped": "6n274/goIFv3BGI4mO9XHX8r7UeDQ9ZSmxurl31Zl0nlQEr8AZJ19/dZfEBMQM/QTau/mkrXct/lIn/R"
+   },
+   "status": "active",
+   "edition": "standard",
+   "ver": "1.2.22"
   }
  ]
 }
