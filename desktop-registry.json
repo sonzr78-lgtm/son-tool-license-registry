@@ -2596,6 +2596,20 @@
    "status": "active",
    "edition": "vip",
    "ver": "0.9.31"
+  },
+  {
+   "product": "AL1",
+   "keyId": "4X98F8",
+   "dev": "6F63-1F47-C94F-48EB",
+   "envelope": {
+    "magic": "SONENV1",
+    "product": "AL1",
+    "ver": "1.0.17",
+    "kcv": "41178935514eebe9",
+    "wrapped": "1VB2M/NH8VK9bRstC3pB6fPcHbt8yGX/OGWvgtODhf/iPkYWPv0PhKLHmgxX8Q6d/ag7/9gX9od5pOG0"
+   },
+   "status": "active",
+   "ver": "1.0.17"
   }
  ]
 }
