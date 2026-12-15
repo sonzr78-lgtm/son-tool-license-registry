@@ -2057,6 +2057,21 @@
    },
    "status": "active",
    "ver": "1.0.9"
+  },
+  {
+   "product": "NQ1",
+   "keyId": "NBV57X",
+   "ver": "1.0.3",
+   "dev": "6F63-1F47-C94F-48EB",
+   "envelope": {
+    "magic": "SONENV1",
+    "product": "NQ1",
+    "ver": "1.0.3",
+    "kcv": "ff3fb764291db17b",
+    "wrapped": "Dp/zv8WjVktp0ztEFv7WP6RTcaSDgNCO5LIFr7QS16K+WdXwLYfBgnGZVLLOng0dmhBVrqmiffJFGm2q"
+   },
+   "status": "active",
+   "edition": "standard"
   }
  ]
 }
