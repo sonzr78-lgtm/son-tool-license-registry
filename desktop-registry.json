@@ -3715,6 +3715,64 @@
    "status": "active",
    "edition": "vip",
    "ver": "0.9.41"
+  },
+  {
+   "product": "DUB1",
+   "keyId": "4JAR23",
+   "dev": "66EC-43E1-A254-5300",
+   "envelope": {
+    "magic": "SONENV1",
+    "product": "DUB1",
+    "ver": "0.9.42",
+    "kcv": "394e6e455098b659",
+    "wrapped": "1xkWl35J8DDbO58w0rTGOj7LXGznKaXJpeWd6dV51fgbnAGb5GgnLUIL+Ro5SpNTcvcUYSiNs0fxxUte"
+   },
+   "status": "active",
+   "ver": "0.9.42"
+  },
+  {
+   "product": "DUB1",
+   "keyId": "ZYCBM3",
+   "dev": "C5CDFFEA8B90",
+   "envelope": {
+    "magic": "SONENV1",
+    "product": "DUB1",
+    "ver": "0.9.42",
+    "kcv": "394e6e455098b659",
+    "wrapped": "vnXRKcNFwUAUEjCsm1UXJEJ68EU0BVO/+aEtATs8qYweCh4ULgro86VLa+YBg/77J/UpXvQFNR9fR01F"
+   },
+   "status": "active",
+   "ver": "0.9.42"
+  },
+  {
+   "product": "DUB1",
+   "keyId": "EGFM8Q",
+   "dev": "66EC-43E1-A254-5300",
+   "envelope": {
+    "magic": "SONENV1",
+    "product": "DUB1",
+    "ver": "0.9.42",
+    "kcv": "394e6e455098b659",
+    "wrapped": "JD9BBNEoj8Gr2a0Ymc35+9yYrWcCGfP3k++jWbcDIJI+Cz8Mfk4dLwDjev2M55R5dAfBugqGMkg6DLs+"
+   },
+   "status": "active",
+   "edition": "vip",
+   "ver": "0.9.42"
+  },
+  {
+   "product": "DUB1",
+   "keyId": "4XFUXD",
+   "dev": "66EC-43E1-A254-5300",
+   "envelope": {
+    "magic": "SONENV1",
+    "product": "DUB1",
+    "ver": "0.9.42",
+    "kcv": "394e6e455098b659",
+    "wrapped": "Fnl4TM8KA+PxYY+9tvQnJ3+m1/dHUUKlLqyxID/93N2pggpVr7cbRMTiwbLrs9QZAInji7LcSb3FmGJ0"
+   },
+   "status": "active",
+   "edition": "vip",
+   "ver": "0.9.42"
   }
  ]
 }
