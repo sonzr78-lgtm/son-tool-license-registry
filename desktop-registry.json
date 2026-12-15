@@ -1954,6 +1954,36 @@
    },
    "status": "active",
    "ver": "1.2.64"
+  },
+  {
+   "product": "AL1",
+   "keyId": "4X98F8",
+   "ver": "1.0.8",
+   "dev": "6F63-1F47-C94F-48EB",
+   "envelope": {
+    "magic": "SONENV1",
+    "product": "AL1",
+    "ver": "1.0.8",
+    "kcv": "ef4c8457a1a5b17d",
+    "wrapped": "WDh1+vJOZMwecLwNpFRV65WYyHSgdpdAfAZWXNCPVk/J95kY3D0HENG8phX9TKBlP5Boo/iGGmnwmqA9"
+   },
+   "status": "active",
+   "edition": "standard"
+  },
+  {
+   "product": "AL1",
+   "keyId": "Q3MCNU",
+   "ver": "1.0.8",
+   "dev": "66EC-43E1-A254-5300",
+   "envelope": {
+    "magic": "SONENV1",
+    "product": "AL1",
+    "ver": "1.0.8",
+    "kcv": "ef4c8457a1a5b17d",
+    "wrapped": "PDSmq7nS1Nzby3rYIvOQ2SxSee88ocDiVBzW1KbgnNuD/NUcbvU7U4g5MceenenKvnkkAAN8ajqjfEbv"
+   },
+   "status": "active",
+   "edition": "standard"
   }
  ]
 }
