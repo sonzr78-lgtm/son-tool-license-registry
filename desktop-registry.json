@@ -2828,6 +2828,34 @@
    "status": "active",
    "edition": "standard",
    "ver": "1.2.22"
+  },
+  {
+   "product": "AL1",
+   "keyId": "4X98F8",
+   "dev": "6F63-1F47-C94F-48EB",
+   "envelope": {
+    "magic": "SONENV1",
+    "product": "AL1",
+    "ver": "1.0.20",
+    "kcv": "99fb539bbdc96250",
+    "wrapped": "3Q/Lpc1DP2dbHyZcC+DuZNMuYY/dLeb2JcFOEGeQYsJiwABaB9/74GgNXXhJacxncQKkONsp5t4yEB36"
+   },
+   "status": "active",
+   "ver": "1.0.20"
+  },
+  {
+   "product": "AL1",
+   "keyId": "Q3MCNU",
+   "dev": "66EC-43E1-A254-5300",
+   "envelope": {
+    "magic": "SONENV1",
+    "product": "AL1",
+    "ver": "1.0.20",
+    "kcv": "99fb539bbdc96250",
+    "wrapped": "Mp1LooencSgGe6UstXHwg6OoRamQ1R/rlt1+0WVOxbTvLzRbU0Dolw1JMYIRjl8pfFM0NisCkjVSGhY/"
+   },
+   "status": "active",
+   "ver": "1.0.20"
   }
  ]
 }
