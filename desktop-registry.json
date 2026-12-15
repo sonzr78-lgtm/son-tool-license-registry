@@ -3292,6 +3292,21 @@
    "status": "active",
    "edition": "standard",
    "ver": "1.2.26"
+  },
+  {
+   "product": "VET1",
+   "keyId": "6V8MVC",
+   "dev": "6F63-1F47-C94F-48EB",
+   "envelope": {
+    "magic": "SONENV1",
+    "product": "VET1",
+    "ver": "1.2.26",
+    "kcv": "e4d7d6121b7562db",
+    "wrapped": "nXCc6ypOr/rjdCIp34f95fp2i3MVtyLi1pBPyV67v3vgaJMpqRpFnUtwhR5XdLr3pM2pgsVp86E0J2dl"
+   },
+   "status": "active",
+   "edition": "standard",
+   "ver": "1.2.26"
   }
  ]
 }
