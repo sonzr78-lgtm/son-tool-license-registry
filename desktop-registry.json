@@ -2959,6 +2959,34 @@
    "status": "active",
    "edition": "vip",
    "ver": "0.9.33"
+  },
+  {
+   "product": "AL1",
+   "keyId": "4X98F8",
+   "dev": "6F63-1F47-C94F-48EB",
+   "envelope": {
+    "magic": "SONENV1",
+    "product": "AL1",
+    "ver": "1.0.21",
+    "kcv": "30b513f4e9075be1",
+    "wrapped": "sYFl8SnYqKEMRaIH+wF03aFqzpMdwKjaVRNKK1pjzS55yYbFVwKbfalCWWzw5ZLlY4tP1G3Jq02ik8c0"
+   },
+   "status": "active",
+   "ver": "1.0.21"
+  },
+  {
+   "product": "AL1",
+   "keyId": "Q3MCNU",
+   "dev": "66EC-43E1-A254-5300",
+   "envelope": {
+    "magic": "SONENV1",
+    "product": "AL1",
+    "ver": "1.0.21",
+    "kcv": "30b513f4e9075be1",
+    "wrapped": "QoPX7V5D4gFEuzdlhRmu4spn/BnBmppG0dZsUOSbMTWVrVMEs495AU03kUczGUHCF87FLZy9EjWZjGIp"
+   },
+   "status": "active",
+   "ver": "1.0.21"
   }
  ]
 }
