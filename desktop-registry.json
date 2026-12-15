@@ -1999,6 +1999,21 @@
    "status": "active",
    "edition": "standard",
    "ver": "1.2.18"
+  },
+  {
+   "product": "VET1",
+   "keyId": "6V8MVC",
+   "dev": "6F63-1F47-C94F-48EB",
+   "envelope": {
+    "magic": "SONENV1",
+    "product": "VET1",
+    "ver": "1.2.18",
+    "kcv": "b40e861bebd9cb50",
+    "wrapped": "ER9X0sNdkf51xt0jEVwkfaBMwLkYIxr9r1APyXjjfPOuBuL+m99xST0T1QTkgGCJrsvxPrvFQ/LrIWbl"
+   },
+   "status": "active",
+   "edition": "standard",
+   "ver": "1.2.18"
   }
  ]
 }
