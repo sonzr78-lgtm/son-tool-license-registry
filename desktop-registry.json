@@ -2220,6 +2220,21 @@
    },
    "status": "active",
    "edition": "standard"
+  },
+  {
+   "product": "VET1",
+   "keyId": "PNGVYS",
+   "dev": "6F631F47C94F48EB",
+   "envelope": {
+    "magic": "SONENV1",
+    "product": "VET1",
+    "ver": "1.2.19",
+    "kcv": "f1503f3e5f1eefaf",
+    "wrapped": "8mgln9MBKIZDGaRJONKP/VoDlapEmYRRwthI4dnouTFIVaUfkjf6639PwT4gigT2sN0psFCtSVFQE/1v"
+   },
+   "status": "active",
+   "edition": "standard",
+   "ver": "1.2.19"
   }
  ]
 }
