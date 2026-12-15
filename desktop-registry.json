@@ -2337,6 +2337,20 @@
    },
    "status": "active",
    "ver": "1.0.13"
+  },
+  {
+   "product": "AL1",
+   "keyId": "Q3MCNU",
+   "dev": "66EC-43E1-A254-5300",
+   "envelope": {
+    "magic": "SONENV1",
+    "product": "AL1",
+    "ver": "1.0.13",
+    "kcv": "c4088e1d4f1f6394",
+    "wrapped": "RfHBx4o603fGpHegfJjlev+N8a41Rpdy9KyIyAZIFM0CF01RMypaBO8rr/bxGKVO24QFuUjpzMD9cD+B"
+   },
+   "status": "active",
+   "ver": "1.0.13"
   }
  ]
 }
