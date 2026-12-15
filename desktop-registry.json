@@ -2351,6 +2351,20 @@
    },
    "status": "active",
    "ver": "1.0.13"
+  },
+  {
+   "product": "AL1",
+   "keyId": "4X98F8",
+   "dev": "6F63-1F47-C94F-48EB",
+   "envelope": {
+    "magic": "SONENV1",
+    "product": "AL1",
+    "ver": "1.0.14",
+    "kcv": "804348b103e00fd6",
+    "wrapped": "hH02zZo1Lpneoqf7ReXfexYV5HCNNwmGb1vLbsRTowVoBoztxgaYtuSK+gCGJmFG3sWdxp2GFG5szY0e"
+   },
+   "status": "active",
+   "ver": "1.0.14"
   }
  ]
 }
