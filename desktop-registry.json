@@ -2669,6 +2669,34 @@
    "status": "active",
    "edition": "standard",
    "ver": "1.2.21"
+  },
+  {
+   "product": "AL1",
+   "keyId": "4X98F8",
+   "dev": "6F63-1F47-C94F-48EB",
+   "envelope": {
+    "magic": "SONENV1",
+    "product": "AL1",
+    "ver": "1.0.18",
+    "kcv": "52df53b9eae09080",
+    "wrapped": "FlIRfqK0Wml6OGP72XGbjKTpdS6qcxnuoJInoYKMkMY3DTqyuWwraRhR9CjxJdPJfA6vuLljsw72RnMg"
+   },
+   "status": "active",
+   "ver": "1.0.18"
+  },
+  {
+   "product": "AL1",
+   "keyId": "Q3MCNU",
+   "dev": "66EC-43E1-A254-5300",
+   "envelope": {
+    "magic": "SONENV1",
+    "product": "AL1",
+    "ver": "1.0.18",
+    "kcv": "52df53b9eae09080",
+    "wrapped": "GuqavyzNzet81lGN3it8xwzbgDX+5BnHjaxp8hAukUaX9NQzi8ZEe/STAeQlkNgKMOqKNitOrHBezHV+"
+   },
+   "status": "active",
+   "ver": "1.0.18"
   }
  ]
 }
