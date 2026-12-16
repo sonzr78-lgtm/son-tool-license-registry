@@ -4792,6 +4792,20 @@
     "wrapped": "JYws0b5tgVIP0C44KHDwgc74eiubWXI1tyvF6g5RGZwC5oYLxnEHPGRG5EWAjU8f4KOtRpwaqSFZiolZ"
    },
    "status": "active"
+  },
+  {
+   "product": "AFD1",
+   "keyId": "B68H9T",
+   "dev": "66EC-43E1-A254-5300",
+   "envelope": {
+    "magic": "SONENV1",
+    "product": "AFD1",
+    "ver": "1.2.75",
+    "kcv": "71f210855b34ddf1",
+    "wrapped": "QvgOSI9YKxusKWqK2jKArPuoT+szNC42qA8498lypVr11kOiTGhx6kbOhiFN5NQxsMUYFh5vK0j2JK8H"
+   },
+   "status": "active",
+   "ver": "1.2.75"
   }
  ]
 }
