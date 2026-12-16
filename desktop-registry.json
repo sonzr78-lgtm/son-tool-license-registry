@@ -4736,6 +4736,20 @@
     "wrapped": "VSm1vtd/f3MiXzG1OWEDyQx3PZ6ZAvU6p2C/4JenVqRaf8E9yyIxkDf7WvXwXC9EZu+SE4zg5THT0jPk"
    },
    "status": "active"
+  },
+  {
+   "product": "ZAL1",
+   "keyId": "774RBM",
+   "dev": "113859C57DC9",
+   "envelope": {
+    "magic": "SONENV1",
+    "product": "ZAL1",
+    "ver": "1.2.30",
+    "kcv": "92cfb77331e3652e",
+    "wrapped": "BDw9tn8GLvNhbFXV4/QcjVB2G1SESMWQM7u/93GIfD3d/3Se++JWyyUUTtEGxIIWQ9xq1phVHiE5svZW"
+   },
+   "status": "active",
+   "ver": "1.2.30"
   }
  ]
 }
