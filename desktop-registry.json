@@ -5589,6 +5589,21 @@
     "wrapped": "CSnIlG54/dGcOUOEeXv1M3hwI9XZZ/E0rz28aEzXYVQXe3/Mv8lrm/YRG7YgrA4pK4pnVM9tzXD5SZxL"
    },
    "status": "active"
+  },
+  {
+   "product": "NQ1",
+   "keyId": "NBV57X",
+   "ver": "1.0.10",
+   "dev": "6F63-1F47-C94F-48EB",
+   "envelope": {
+    "magic": "SONENV1",
+    "product": "NQ1",
+    "ver": "1.0.10",
+    "kcv": "4c3344d180f24624",
+    "wrapped": "lvd4i1FKwDTZuwCMzeJGdPhM6alrJuZm7Lgtmvjl5xXJv46xaDUZyPCS7XjSkebvdxqlZqgcYFuL64Xu"
+   },
+   "status": "active",
+   "edition": "standard"
   }
  ]
 }
