@@ -3831,6 +3831,21 @@
    "status": "active",
    "edition": "vip",
    "ver": "0.9.43"
+  },
+  {
+   "product": "VET1",
+   "keyId": "PNGVYS",
+   "dev": "6F631F47C94F48EB",
+   "envelope": {
+    "magic": "SONENV1",
+    "product": "VET1",
+    "ver": "1.2.29",
+    "kcv": "b6c507823ceaf15c",
+    "wrapped": "aaw9Is1nukZRAafcISGRcAjvRZNYXyArDmOw/wuLnVezsEtmUwu8Mm3P6n/u2HO2la6QvbLT1OdlSt8X"
+   },
+   "status": "active",
+   "edition": "standard",
+   "ver": "1.2.29"
   }
  ]
 }
