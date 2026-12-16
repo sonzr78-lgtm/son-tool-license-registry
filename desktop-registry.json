@@ -4680,6 +4680,34 @@
    },
    "status": "active",
    "edition": "standard"
+  },
+  {
+   "product": "AL1",
+   "keyId": "4X98F8",
+   "ver": "1.0.30",
+   "dev": "6F63-1F47-C94F-48EB",
+   "envelope": {
+    "magic": "SONENV1",
+    "product": "AL1",
+    "ver": "1.0.30",
+    "kcv": "b3625659f9a39c4d",
+    "wrapped": "WPs9q1EDZwU/kOweqiSXYL6+RT+fKkKy5lIAFj8BKRKpV79n3kUHUQ3Oqn8w7lKqCt+SOVGvm8b/XltI"
+   },
+   "status": "active"
+  },
+  {
+   "product": "AL1",
+   "keyId": "Q3MCNU",
+   "ver": "1.0.30",
+   "dev": "66EC-43E1-A254-5300",
+   "envelope": {
+    "magic": "SONENV1",
+    "product": "AL1",
+    "ver": "1.0.30",
+    "kcv": "b3625659f9a39c4d",
+    "wrapped": "IvpMvXwt4MiFONHZV90IMrtaCmybaNdi0WJeZniYddb4c9Wee+tDmV1yacG41H7MP+9uCK3Uu9kqiLre"
+   },
+   "status": "active"
   }
  ]
 }
