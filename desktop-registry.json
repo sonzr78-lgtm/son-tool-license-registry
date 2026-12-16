@@ -4552,6 +4552,20 @@
    },
    "status": "active",
    "ver": "1.2.71"
+  },
+  {
+   "product": "ZAL1",
+   "keyId": "774RBM",
+   "dev": "113859C57DC9",
+   "envelope": {
+    "magic": "SONENV1",
+    "product": "ZAL1",
+    "ver": "1.2.29",
+    "kcv": "19f0f52eb2f07ac9",
+    "wrapped": "e9XwvvHrqHrMoKWsCvIFAW2bDyu9OQMVV33If1BNd0cRHOx+GDr0TdQWF0u9DzOhRhpND/qLq8umh1Py"
+   },
+   "status": "active",
+   "ver": "1.2.29"
   }
  ]
 }
