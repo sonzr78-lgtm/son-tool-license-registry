@@ -5530,6 +5530,21 @@
    "status": "active",
    "edition": "standard",
    "ver": "1.2.35"
+  },
+  {
+   "product": "VET1",
+   "keyId": "PNGVYS",
+   "dev": "6F631F47C94F48EB",
+   "envelope": {
+    "magic": "SONENV1",
+    "product": "VET1",
+    "ver": "1.2.36",
+    "kcv": "9d767d2567d4d86a",
+    "wrapped": "DZuCneXOtz+8y0ZNNDC6KLidcmeShYvO2hTbJc9jhjoA76Z0YIV715Q+OoQx//pOF++z9JAbS8Hsjfhy"
+   },
+   "status": "active",
+   "edition": "standard",
+   "ver": "1.2.36"
   }
  ]
 }
