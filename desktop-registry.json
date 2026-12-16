@@ -4007,6 +4007,20 @@
    },
    "status": "active",
    "ver": "1.2.26"
+  },
+  {
+   "product": "ZAL1",
+   "keyId": "HX2GR3",
+   "dev": "C5CDFFEA8B90",
+   "envelope": {
+    "magic": "SONENV1",
+    "product": "ZAL1",
+    "ver": "1.2.26",
+    "kcv": "2855845a04936c03",
+    "wrapped": "lOg5/Bz3CWxEWUMEWYwT0WnERbLlRya4EZqCFyhkt1V7H8SIJM3JSvds+p2jQLqmSgEKeMQYWpopLU30"
+   },
+   "status": "active",
+   "ver": "1.2.26"
   }
  ]
 }
