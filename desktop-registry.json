@@ -5063,6 +5063,20 @@
    "status": "active",
    "edition": "vip",
    "ver": "0.9.48"
+  },
+  {
+   "product": "AFD1",
+   "keyId": "B68H9T",
+   "ver": "1.2.79",
+   "dev": "66EC-43E1-A254-5300",
+   "envelope": {
+    "magic": "SONENV1",
+    "product": "AFD1",
+    "ver": "1.2.79",
+    "kcv": "c73f232a0925d11e",
+    "wrapped": "SA6Qvl9WWqDuMwShjvueCtMEYqpr0koB6E4FY0oY9hDjCHjIuLH7H2ASTfEDyY+hWbDESQdaicafSft4"
+   },
+   "status": "active"
   }
  ]
 }
