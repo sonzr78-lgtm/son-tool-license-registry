@@ -5664,6 +5664,35 @@
    "status": "active",
    "edition": "standard",
    "ver": "1.2.37"
+  },
+  {
+   "product": "NQ1",
+   "keyId": "NBV57X",
+   "dev": "6F63-1F47-C94F-48EB",
+   "envelope": {
+    "magic": "SONENV1",
+    "product": "NQ1",
+    "ver": "1.0.12",
+    "kcv": "0440b33f8a6ea22e",
+    "wrapped": "4FmMOXrq9DR9xfeJHxiqzULiPvDUMZ3ynXs/Ve26n91yOXe4CfntIDgEquFbjRT9kR6vFDq5ILN6LtAu"
+   },
+   "status": "active",
+   "edition": "standard",
+   "ver": "1.0.12"
+  },
+  {
+   "product": "EDT1",
+   "keyId": "6HVYNP",
+   "dev": "66EC-43E1-A254-5300",
+   "envelope": {
+    "magic": "SONENV1",
+    "product": "EDT1",
+    "ver": "1.1.53",
+    "kcv": "1ee3ba8e918b9bca",
+    "wrapped": "UL8b311C1z7hTbXKyLiwA5H1QbddTDcK0wdbxkdxf3aQdVR0q5tQfx7qAahfbA5fK3Yq+aolKXJ77C3c"
+   },
+   "status": "active",
+   "ver": "1.1.53"
   }
  ]
 }
