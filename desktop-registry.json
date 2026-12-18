@@ -6083,6 +6083,21 @@
    },
    "status": "active",
    "edition": "vip"
+  },
+  {
+   "product": "BCU1",
+   "keyId": "VBJJY8",
+   "ver": "1.0.24",
+   "dev": "66EC-43E1-A254-5300",
+   "envelope": {
+    "magic": "SONENV1",
+    "product": "BCU1",
+    "ver": "1.0.24",
+    "kcv": "bb43fb33be4bc608",
+    "wrapped": "Zs7KlP3gerNEjhd5BhZH8x33RVRBv2zdl24a2WDrMayGcYVbv6rjw7PaPmW1PAI/230Ff2PwFMzdpCtD"
+   },
+   "status": "active",
+   "edition": "vip"
   }
  ]
 }
