@@ -6307,6 +6307,21 @@
     "wrapped": "ASnQX8Kz/jNLVM55fdsrsu3wCve2TnCddUMObvUkX9TqjbakAMapnu8oDuoNygq1hFMuD+oDXhSF7XpZ"
    },
    "status": "active"
+  },
+  {
+   "product": "CRM1",
+   "keyId": "dac-1119",
+   "ver": "1.1.119",
+   "dev": "M3WE-HYNC-KRJQ-AMK7",
+   "envelope": {
+    "magic": "SONENV1",
+    "product": "CRM1",
+    "ver": "1.1.119",
+    "kcv": "791f972812b1f8fc",
+    "wrapped": "Z80bT3UaXv+86NgGKNUP8K3BrK24fTKk44G8H0uoPRV+WH5gCBB31mj7GB5zsUxkoFjr+QELSxNAFVLR"
+   },
+   "status": "active",
+   "edition": "standard"
   }
  ]
 }
