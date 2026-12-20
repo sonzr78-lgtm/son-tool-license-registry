@@ -6293,6 +6293,20 @@
    },
    "status": "active",
    "edition": "standard"
+  },
+  {
+   "product": "EDT1",
+   "keyId": "6HVYNP",
+   "ver": "1.1.103",
+   "dev": "66EC-43E1-A254-5300",
+   "envelope": {
+    "magic": "SONENV1",
+    "product": "EDT1",
+    "ver": "1.1.103",
+    "kcv": "4be804297149d5ee",
+    "wrapped": "ASnQX8Kz/jNLVM55fdsrsu3wCve2TnCddUMObvUkX9TqjbakAMapnu8oDuoNygq1hFMuD+oDXhSF7XpZ"
+   },
+   "status": "active"
   }
  ]
 }
